@@ -1,0 +1,12 @@
+studentId: "20180360"
+environment: dev
+replicaCount: 1
+image:
+  repository: asia-northeast3-docker.pkg.dev/kimjunseok-exam-20180360/kimjunseok-repo/todo-gemini-agent-final
+service:
+  type: ClusterIP
+autoscaling:
+  enabled: false
+  minReplicas: 1
+  maxReplicas: 6
+  cpuPercent: 50

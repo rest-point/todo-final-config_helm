@@ -1,0 +1,6 @@
+environment: prod
+image:
+  repository: asia-northeast3-docker.pkg.dev/kimjunseok-exam-20180360/kimjunseok-repo/todo-gemini-agent-final
+  tag: "final-20180360@sha256:9270b8000dce01a69ebb8ef71219e60e7f0dbfc8afd252a57557f0cdba8a337d"
+service:
+  type: LoadBalancer
